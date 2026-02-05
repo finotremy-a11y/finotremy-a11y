@@ -1,4 +1,4 @@
-# Salut, moi c’est Remy 
+# Mon Readme
 
 Développeur full‑stack en reconversion, passionné par la création d’applications utiles, propres et bien structurées.  
 Après plusieurs années dans la gestion agricole, j’ai choisi de me tourner vers le développement web pour construire des outils modernes, efficaces et accessibles.
